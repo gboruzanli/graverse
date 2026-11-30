@@ -8,6 +8,7 @@ import {
   nav,
   researchAreas,
   fundedProjects,
+  labMembers,
   pageCopy,
   contactEmail,
   dblpUrl,
@@ -169,7 +170,17 @@ export function SiteHome({ locale }: { locale: Locale }) {
             )}
           </div>
         </article>
-        <div className="formation-note"><span>{copy.people.formationLabel}</span><p>{copy.people.formationText}</p></div>
+        <div className="member-section">
+          <span className="member-heading">{copy.people.membersHeading}</span>
+          <ul className="member-grid">
+            {labMembers.map((member) => (
+              <li key={member.name}>
+                <strong>{member.name}</strong>
+                <span>{member[locale]}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <section className="resources section-shell" id="resources">

@@ -262,8 +262,7 @@ export const pageCopy = {
       emailLabel: "Send an email",
       cvLabelTr: "CV (Turkish)",
       cvLabelEn: "CV (English)",
-      formationLabel: "Graduate researchers",
-      formationText: "Member profiles will be announced as the lab community takes shape.",
+      membersHeading: "Lab members",
     },
     resources: {
       sectionNumber: "05 / Open resources",
@@ -373,8 +372,7 @@ export const pageCopy = {
       emailLabel: "E-posta gönder",
       cvLabelTr: "CV (Türkçe)",
       cvLabelEn: "CV (İngilizce)",
-      formationLabel: "Lisansüstü araştırmacılar",
-      formationText: "Üye profilleri laboratuvar topluluğu şekillendikçe duyurulacaktır.",
+      membersHeading: "Laboratuvar üyeleri",
     },
     resources: {
       sectionNumber: "05 / Açık kaynaklar",
@@ -402,6 +400,13 @@ export const pageCopy = {
     },
   },
 } as const;
+
+export const labMembers = [
+  { name: "Canan Çiftçi", en: "Assoc. Prof. Dr.", tr: "Doç. Dr." },
+  { name: "Bahtınur Şener", en: "MSc Student", tr: "Yüksek Lisans Öğrencisi" },
+  { name: "Hatice Şanlı Ağbaht", en: "MSc Student", tr: "Yüksek Lisans Öğrencisi" },
+  { name: "Yener Emirhan Kaya", en: "MSc Student", tr: "Yüksek Lisans Öğrencisi" },
+] as const;
 
 export const contactEmail = "gulnaz.boruzanli@ege.edu.tr";
 export const dblpUrl = "https://dblp.org/pid/179/3810.html";
