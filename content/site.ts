@@ -184,7 +184,7 @@ export const pageCopy = {
     headerCta: "Collaborate",
     hero: {
       kicker: "Research laboratory",
-      titleLine1: "We explore the",
+      titleLine1: "We study the",
       titleEm: "universe of graphs.",
       lead: "Graverse Lab advances graph theory, algorithms, network science, and graph-centered artificial intelligence—connecting rigorous mathematics to resilient real-world systems.",
       ctaPrimary: "Enter the universe",
