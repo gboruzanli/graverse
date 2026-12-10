@@ -26,10 +26,11 @@ To enable the contact form, copy `.env.example` to `.env.local` and set
 `NEXT_PUBLIC_FORMSPREE_ENDPOINT` to a Formspree form endpoint.
 
 ## Deployment
-Pushing to `main` builds the site and publishes it to GitHub Pages via
-`.github/workflows/deploy.yml`. The repository's **Settings → Pages → Source**
-must be set to "GitHub Actions" for this to take effect. The custom domain is
-served from `public/CNAME`.
+Pushing to `main` builds the site and pushes the static export to the
+`gh-pages` branch via `.github/workflows/deploy.yml`. The repository's
+**Settings → Pages → Source** must be "Deploy from a branch", with the branch
+set to `gh-pages` / `(root)`. The custom domain is served from `public/CNAME`,
+which is copied into the published output at build time.
 
 ## License
 The source code is MIT-licensed (see `LICENSE`). Research content —
