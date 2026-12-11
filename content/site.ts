@@ -304,7 +304,7 @@ export const pageCopy = {
       fieldsLabel: "Temel alanlar",
       fields: "Çizgeler · Ağlar · Yapay zekâ",
     },
-    manifesto: "Çizgelerin yapısını araştırıyoruz. Graverse, Ege Üniversitesi'nde yapısal çizge kuramı üzerine çalışan bir araştırma grubudur. Araştırmalarımız baskınlık, packing boyama, karşılıklı görünürlük ve bağlantılılık üzerine odaklanmaktadır. Çizge yapısının bu parametreleri nasıl şekillendirdiğini ve bunun, bu parametreleri hesaplamak için kullanılan algoritmalar hakkında bize ne söylediğini inceliyoruz. Ayrıca karmaşık ağlarda topluluk tespitine odaklanarak çizge kümelemesini de araştırıyoruz.",
+    manifesto: "Çizgelerin yapısını araştırıyoruz. Graverse, Ege Üniversitesi'nde yapısal çizge kuramı üzerine çalışan bir araştırma grubudur. Araştırmalarımız baskınlık, Paketleme boyama, karşılıklı görünürlük ve bağlantılılık üzerine odaklanmaktadır. Çizge yapısının bu parametreleri nasıl şekillendirdiğini ve bunun, bu parametreleri hesaplamak için kullanılan algoritmalar hakkında bize ne söylediğini inceliyoruz. Ayrıca karmaşık ağlarda topluluk tespitine odaklanarak çizge kümelemesini de araştırıyoruz.",
     research: {
       sectionNumber: "01 / Araştırma evreni",
       heading1: "Birbirine bağlı",
