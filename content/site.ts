@@ -194,7 +194,7 @@ export const pageCopy = {
       fieldsLabel: "Core fields",
       fields: "Graphs · Networks · AI",
     },
-    manifesto: "Every complex system leaves a graph behind. We study its structure, test its limits, and build methods that make connections legible, reliable, and useful.",
+    manifesto: "We explore the structure of graphs. Graverse is a research group at Ege University working on structural graph theory. Our research focuses on domination, packing coloring, mutual visibility, and connectivity. We study how graph structure shapes these parameters and what it tells us about the algorithms used to compute them. We also explore graph clustering, with a focus on community detection in complex networks.",
     research: {
       sectionNumber: "01 / Research universe",
       heading1: "Four connected",
@@ -304,7 +304,7 @@ export const pageCopy = {
       fieldsLabel: "Temel alanlar",
       fields: "Çizgeler · Ağlar · Yapay zekâ",
     },
-    manifesto: "Her karmaşık sistem ardında bir çizge bırakır. Biz onun yapısını inceler, sınırlarını sınar ve bağlantıları anlaşılır, güvenilir ve yararlı kılan yöntemler geliştiririz.",
+    manifesto: "Çizgelerin yapısını araştırıyoruz. Graverse, Ege Üniversitesi'nde yapısal çizge kuramı üzerine çalışan bir araştırma grubudur. Araştırmalarımız baskınlık, packing boyama, karşılıklı görünürlük ve bağlantılılık üzerine odaklanmaktadır. Çizge yapısının bu parametreleri nasıl şekillendirdiğini ve bunun, bu parametreleri hesaplamak için kullanılan algoritmalar hakkında bize ne söylediğini inceliyoruz. Ayrıca karmaşık ağlarda topluluk tespitine odaklanarak çizge kümelemesini de araştırıyoruz.",
     research: {
       sectionNumber: "01 / Araştırma evreni",
       heading1: "Birbirine bağlı",
